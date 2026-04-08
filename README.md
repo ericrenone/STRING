@@ -250,44 +250,83 @@ Both see the critical line as a T-duality self-dual point. Neither can prove it 
 
 ## V. Formal Summary
 
-| Object | String Theory | ERI / CHORD |
-|---|---|---|
-| Point particle ($p = 0$) | Worldline action $-m\int\sqrt{-\dot{X}^2}\,d\tau$ | Single gradient datum $g_t$: $\rho_0$ |
-| String ($p = 1$) | Nambu-Goto worldsheet area | Pairwise coordination: $I(a_t; a_s \mid X_{t-1})$ at $\rho_1$ |
-| Membrane ($p = 2$, Dirac) | Worldvolume 3-area | Cyclic coordination surface: $\rho_2$ |
-| $p$-brane ($p \geq 3$) | $(p+1)$-dimensional worldvolume | Higher FERN registers: $\rho_3, \rho_4, \rho_5$ |
-| Induced metric $g_{ab}$ | Gradient outer product $g_t g_t^\top$ | |
-| Auxiliary metric $h_{ab}$ | Fisher matrix $F$ | |
-| Nambu-Goto $\to$ Polyakov | Vanilla SGD $\to$ natural gradient | |
-| Weyl invariance | Chentsov invariance under sufficient statistics | |
-| Critical dimension $D = 10$ | No critical dimension | |
-| String tension $T$ | Inverse Fisher condition $\kappa(F)^{-1}$ | |
-| Neumann boundary | col$(F)$: active Fisher direction | |
-| Dirichlet boundary | ker$(F)$: Stage-15 zeroed direction | |
-| D-brane | Kernel $K$: shared coordination structure | |
-| Open string on D-brane | Petal $P_i$: contribution ending on the kernel | |
-| Closed string | Kernel cycle: self-sustaining coordination loop | |
-| Worldsheet topology change | PRIMA $\Delta\text{rank}(F) = +1$ | |
-| Self-dual radius $R^* = \sqrt{\alpha'}$ | $\varphi$-equilibrium $\|\bar{\Xi}\| = \log\varphi$ | |
-| T-duality $R \leftrightarrow \alpha'/R$ | Fisher functional equation $s \leftrightarrow 1 - s$ | |
-| S-duality $g_s \leftrightarrow 1/g_s$ | MEP self-duality at $\varphi$-equilibrium | |
-| Five string theories (petals) | Five petals $P_1, \ldots, P_5$ of the Sunflower | |
-| M-theory (kernel) | TH$(a,d)$ at the Imago condition $G_{\text{coord}} = \Phi(K)$ | |
-| $10^{500}$ landscape vacua | 2 parameters: $(a, d)$ | |
-| Swampland | Independence Baseline: $G_{\text{coord}} = 0$ | |
-| 50 years, 0 confirmed unique predictions | 2 years, 0 tested predictions | |
+### Extended Objects
+
+| $p$ | String Theory | ERI / CHORD |
+|:---:|---|---|
+| 0 | **Point particle.** Worldline action: $S_0 = -m\int d\tau\sqrt{-\dot{X}^2}$ | **Single gradient datum** $g_t$ at register $\rho_0$ ($\log 2$) |
+| 1 | **String.** Nambu-Goto worldsheet area: $S_1 = -T\int d^2\sigma\sqrt{-\det g}$ | **Pairwise coordination** $I(a_t; a_s \mid X_{t-1})$ at register $\rho_1$ ($\log\varphi$) |
+| 2 | **Membrane (Dirac).** Worldvolume 3-area: $S_2 = -T_2\int d^3\sigma\sqrt{-\det g}$ | **Cyclic coordination surface** at register $\rho_2$ ($\pi$) |
+| 3 | **3-brane.** 4-dimensional worldvolume | **Compositional analysis** at register $\rho_3$ ($\log K_\infty$) |
+| 4 | **4-brane.** 5-dimensional worldvolume | **Developmental cycle** at register $\rho_4$ ($\log(\Omega/\pi)$) |
+| 5 | **5-brane.** 6-dimensional worldvolume | **Metamodeling synthesis** at register $\rho_5$ ($\log\Gamma(1/4)$) |
+
+### Geometry
+
+| String Theory | ERI / CHORD |
+|---|---|
+| Induced metric $g_{ab} = \eta_{\mu\nu}\partial_a X^\mu \partial_b X^\nu$ | Gradient outer product $g_t g_t^\top$: local curvature of loss landscape |
+| Auxiliary worldsheet metric $h_{ab}$ (Polyakov) | Fisher information matrix $F = \sum_t g_t g_t^\top / B$ |
+| Nambu-Goto $\to$ Polyakov linearization | Vanilla SGD $\to$ natural gradient $F^{-1}g$ |
+| Weyl invariance: $h_{ab} \to e^{2\omega}h_{ab}$, traceless $T^a{}_a = 0$ | Chentsov invariance: $F$ is the unique metric invariant under sufficient statistics |
+| Critical dimension $D = 26$ (bosonic) or $D = 10$ (super) | No critical dimension: TH$(a,d)$ defined over $\mathbb{Z}$ for any ambient $d$ |
+| String tension $T = (2\pi\alpha')^{-1}$ | Inverse Fisher condition number $\kappa(F)^{-1}$ |
+
+### Boundary Conditions and Branes
+
+| String Theory | ERI / CHORD |
+|---|---|
+| Neumann boundary: $\partial_\sigma X^\mu = 0$, string endpoint moves freely | col$(F)$: Fisher eigenvalue above $\varepsilon$, natural gradient update proceeds |
+| Dirichlet boundary: $X^\mu = \text{const}$, string endpoint pinned | ker$(F)$: Fisher eigenvalue below $\varepsilon$, Stage-15 zeroed |
+| D$p$-brane: $(p+1)$ Neumann directions, $(D-p-1)$ Dirichlet | Fisher rank $r$: $r$ active directions in col$(F)$, $(d-r)$ zeroed in ker$(F)$ |
+| D-brane as boundary state $\lvert D_p\rangle$ | Kernel $K$: shared coordination structure on which contributions terminate |
+| Open string stretched between D-branes | Petal $P_i$: contribution connecting to the kernel through $X_{t-1}$ |
+| Closed string propagating in bulk | Kernel cycle: self-sustaining coordination loop, no boundary |
+| Worldsheet topology change (handle, crosscap) | PRIMA event: $\Delta\text{rank}(F) = +1$, new coordination channel opens |
+
+### Dualities and Fixed Points
+
+| String Theory | ERI / CHORD |
+|---|---|
+| T-duality: $R \leftrightarrow \alpha'/R$ | Fisher functional equation: $s \leftrightarrow 1 - s$ |
+| Self-dual radius $R^* = \sqrt{\alpha'}$ | $\varphi$-equilibrium: $\lvert\bar{\Xi}\rvert = \log\varphi \approx 0.481$ |
+| S-duality: $g_s \leftrightarrow 1/g_s$ (Type IIB) | MEP self-duality at the $\varphi$-equilibrium |
+| SL$(2,\mathbb{Z})$ U-duality group | Modular group of TH$(a,d)$ on $\text{SL}(2,\mathbb{Z})\backslash\mathbb{H}^2$ (Wiles 1995) |
+| Enhanced symmetry at self-dual radius | Maximum $G_{\text{coord}}$ at $\varphi$-equilibrium; kernel fully crystallized |
+
+### Unification
+
+| String Theory | ERI / CHORD |
+|---|---|
+| Five string theories (Type I, IIA, IIB, Het $E_8{\times}E_8$, Het $SO(32)$) | Five petals $P_1, \ldots, P_5$ of the Sunflower |
+| M-theory in $D = 11$: the shared kernel (Witten 1995) | TH$(a,d)$ at the Imago condition: $G_{\text{coord}} = \Phi(K)$ |
+| Duality web: $I(P_i; P_j \mid K_{\text{M-theory}}) > 0$ | Sunflower: $I(P_i; P_j \mid K) > 0$ through shared kernel |
+| $\sim 10^{500}$ landscape vacua from compactification and flux | 2 parameters: $(a, d)$ determined by the coordination system |
+| Swampland: EFTs inconsistent with quantum gravity | Independence Baseline: $G_{\text{coord}} = 0$, no crystallized kernel |
+
+### Empirical Status
+
+| String Theory | ERI / CHORD |
+|---|---|
+| 50+ years since formulation | $\sim$2 years since formulation |
+| 0 unique predictions confirmed by experiment | 0 predictions tested |
+| Unfalsifiable by excess: $10^{500}$ vacua accommodate any observation | Falsifiable but untested: $\lvert\bar{\Xi}\rvert \to \log\varphi$ is a specific, checkable claim |
+| Supersymmetric partners not found at LHC (ATLAS/CMS 2012–2024) | TRACTUS col$(F)$/ker$(F)$ speedup not benchmarked |
+| No institution volunteered to host Strings 2026 | CONCERT instrument not deployed |
 
 ---
 
 ## VI. Synthesis
 
-The Nambu-Goto action measures worldsheet area. The Fisher information matrix measures parameter-space curvature. The Polyakov linearization introduces an auxiliary field that makes the square root tractable. The natural gradient introduces the Fisher matrix that makes the gradient descent tractable. Both are the same move: replace a nonlinear variational principle with a quadratic one plus an auxiliary geometric field.
+The Nambu-Goto action measures worldsheet area. The Fisher matrix measures parameter-space curvature. The Polyakov linearization introduces an auxiliary metric that makes the square root tractable. The natural gradient introduces the Fisher matrix that makes gradient descent tractable. Both are the same move: replace a nonlinear variational principle with a quadratic one plus an auxiliary geometric field.
 
-String theory carried this move further than any programme in physics — generating dualities, extended objects, anomaly cancellation, black hole entropy, and an entire landscape of mathematical structures. It also encountered the landscape problem, the absence of unique predictions, and the failure of supersymmetric predictions at the LHC. After fifty years, no unique prediction of string theory has been confirmed by experiment.
+String theory carried this move further than any programme in the history of physics — anomaly cancellation, black hole entropy, AdS/CFT, mirror symmetry, the moonshine programme. It also encountered the landscape problem, the absence of unique predictions, and the non-observation of supersymmetry at the LHC. After fifty years, no unique prediction has been confirmed by experiment.
 
-The ERI programme carries the same structural move into coordination theory — replacing the intractable partition function $Z(X;\beta)$ with a tractable natural gradient computation on the TH$(a,d)$ substrate. It has not yet encountered the landscape problem (two parameters, not $10^{500}$), but it has also not produced a single confirmed prediction (zero experiments run).
+The ERI programme carries the same structural move into coordination theory — replacing the intractable partition function $Z(X;\beta)$ with a tractable natural gradient computation on the TH$(a,d)$ substrate. Its Polyakov linearization generalizes where string theory's does not: the Fisher auxiliary field works at all $p$ (all FERN register depths), while the worldsheet metric works only at $p = 1$. It has two parameters instead of $10^{500}$ vacua. It makes specific falsifiable predictions ($\lvert\bar{\Xi}\rvert \to \log\varphi$, PRIMA rank crossings, col$(F)$/ker$(F)$ speedup). None have been tested.
 
-The comparison resolves to a single question: will ERI run the experiment before it builds the landscape? String theory built the landscape first. The experiment never came.
+The comparison resolves to one question: will ERI run the experiment before it builds the landscape?
+
+String theory built the landscape first. The experiment never came.
 
 ---
 
